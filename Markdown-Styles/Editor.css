@@ -1,0 +1,45 @@
+html, body { margin: 0; padding: 0; background: #ffffff; color: #000000; }
+
+body { padding: 4px 6px; font-family: 'Lucida Console', 'Segoe UI', Arial, sans-serif; font-size: 13px; line-height: 13px; word-wrap: break-word; }
+
+body > *:first-child { margin-top: 0 !important; }
+body > *:last-child { margin-bottom: 0 !important; }
+
+h1, h2, h3, h4, h5, h6 { margin: 1.2em 0 0.6em; font-weight: 600; line-height: 1.25; }
+h1 { font-size: 2em; }
+h2 { font-size: 1.5em; border-bottom: 1px solid #dbdbdb; padding-bottom: 0.3em; }
+h3 { font-size: 1.25em; }
+h4 { font-size: 1em; }
+h5, h6 { font-size: 0.875em; color: #595959; }
+
+p, blockquote, ul, ol, dl, table, pre { margin-top: 0; margin-bottom: 1em; }
+a { color: #0969da; text-decoration: underline; }
+/*a:hover { text-decoration: underline; }*/
+strong { font-weight: 600; }
+hr { height: 0; margin: 1.5em 0; padding: 0; background: transparent; border: 0; border-bottom: 1px solid #dbdbdb; }
+blockquote { margin-left: 0; padding: 0 1em; color: #595959; border-left: 0.25em solid #dbdbdb; }
+blockquote > :first-child { margin-top: 0; }
+blockquote > :last-child { margin-bottom: 0; }
+
+ul, ol { padding-left: 2em; }
+ul > li[data-bullet] { list-style: none; position: relative; }
+ul > li[data-bullet]:before { content: attr(data-bullet) " "; position: absolute; right: 100%; white-space: pre; }
+ul ul, ul ol, ol ol, ol ul { margin-top: 0; margin-bottom: 0; }
+
+li + li { margin-top: 0.25em; }
+li > p { margin-top: 1em; }
+
+code, pre { font-family: Consolas, 'Courier New', monospace; background-color: #f2f2f2; border-radius: 3px; }
+code { padding: 0.2em 0.4em; font-size: 85%; }
+
+pre { padding: 12px; overflow: auto; line-height: 1.45; }
+pre code { padding: 0; background-color: transparent; border: 0; font-size: 100%; }
+
+table { border-collapse: collapse; border-spacing: 0; }
+table th, table td { padding: 6px 13px; border: 1px solid #dbdbdb; }
+table th { font-weight: 600; background-color: #f2f2f2; }
+table tr:nth-child(2n) { background-color: #f7f7f7; }
+
+img { max-width: 100%; }
+
+kbd { display: inline-block; padding: 3px 5px; font: 11px Consolas, 'Courier New', monospace; line-height: 10px; border: 1px solid #dbdbdb; border-radius: 3px; }
