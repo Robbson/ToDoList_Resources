@@ -28,10 +28,13 @@ ul, ol, dl { margin-top: 0; margin-bottom: 0em; }
 
 p, blockquote, table, pre { margin-top: 1em; margin-bottom: 0em; }
 
-/* Indentation for bullet-items, but unfortunately for - and -> the same */
-ul, ol { padding-left: 24px; } /* was 2.0em*/
+/* Indentation for bullet-items: match the editor's text indentation
+   ("- " = 2 chars, "-> " / "=> " = 3 chars; 1 char = 8px in Lucida Console 13px) */
+ul, ol { padding-left: 16px; }
+ol { padding-left: 24px; }
 
 ul > li[data-bullet] { list-style: none; position: relative; }
+ul > li[data-bullet="->"], ul > li[data-bullet="=>"] { margin-left: 8px; }
 
 ul > li[data-bullet]:before { content: attr(data-bullet) " "; position: absolute; right: 100%; white-space: pre; }
 
