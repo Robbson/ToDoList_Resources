@@ -18,7 +18,7 @@ body > *:first-child { margin-top: 0 !important; }
 body > *:last-child { margin-bottom: 0 !important; }
 
 h1, h2, h3, h4, h5, h6 { margin: 1.2em 0 0.6em; font-weight: 600; line-height: 1.25; }
-h1 { font-size: 2em; }
+h1 { font-size: 2em; border-bottom: 1px solid #dbdbdb; padding-bottom: 0.3em; }
 h2 { font-size: 1.5em; border-bottom: 1px solid #dbdbdb; padding-bottom: 0.3em; }
 h3 { font-size: 1.25em; }
 h4 { font-size: 1em; }
