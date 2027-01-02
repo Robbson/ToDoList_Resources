@@ -8,6 +8,8 @@ body {
 	font-size: 13px;
 	line-height: 13px;
 	word-wrap: break-word;
+	
+	margin-bottom: 2em;
 }
 
 strong { font-weight: 600; }
