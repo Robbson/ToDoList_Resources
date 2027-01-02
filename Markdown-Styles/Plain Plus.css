@@ -12,6 +12,10 @@ body {
 	margin-bottom: 2em;
 }
 
+h1,h2 {
+	font-family: Arial
+}
+
 strong { font-weight: 600; }
 
 a { color: #0969da; }
