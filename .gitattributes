@@ -11,3 +11,6 @@
 *.svg binary
 *.zip binary
 *.tdl binary
+
+# UTF-16LE with BOM: EOL conversion corrupts the low byte of every LF code unit
+ToDoList.ini binary
