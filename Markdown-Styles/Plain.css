@@ -12,21 +12,35 @@ body {
 
 strong { font-weight: 600; }
 
-a { color: #0969da; text-decoration: underline; }
+a { color: #0969da; }
 
-body > *:first-child { margin-top: 0 !important; }
+/* First-line spacing: keep the first block off the top edge and avoid
+   double spacing when a loose list wraps its first item in a paragraph.
+   Headings start with only a litte top spacing, depending on the level */
+body > p:first-child, body > ul:first-child, body > ol:first-child, body > dl:first-child, body > blockquote:first-child, body > table:first-child, body > pre:first-child {
+	margin-top: 1em;
+}
+
+body > h1:first-child {
+	margin-top: 0.2em;
+}
+
+body > h2:first-child, body > h3:first-child, body > h4:first-child, body > h5:first-child, body > h6:first-child {
+	margin-top: 0.5em;
+}
+
+body > *:first-child > *:first-child, body > *:first-child > *:first-child > *:first-child, body > *:first-child > *:first-child > *:first-child > *:first-child {
+	margin-top: 0em;
+}
 body > *:last-child { margin-bottom: 0 !important; }
 
+/* Headline formatting */
 h1, h2, h3, h4, h5, h6 { margin: 1.2em 0 0.6em; font-weight: 600; line-height: 1.25; }
-h1 { font-size: 2em; border-bottom: 1px solid #dbdbdb; padding-bottom: 0.3em; }
-h2 { font-size: 1.5em; border-bottom: 1px solid #dbdbdb; padding-bottom: 0.3em; }
+h1 { font-size: 2em; padding-bottom: 0.3em; }
+h2 { font-size: 1.5em; padding-bottom: 0.3em; }
 h3 { font-size: 1.25em; }
 h4 { font-size: 1em; }
 h5, h6 { font-size: 0.875em; color: #595959; }
-
-ul, ol, dl { margin-top: 0; margin-bottom: 0em; }
-
-p, blockquote, table, pre { margin-top: 1em; margin-bottom: 0em; }
 
 /* Indentation for bullet-items: match the editor's text indentation
    ("- " = 2 chars, "-> " / "=> " = 3 chars; 1 char = 8px in Lucida Console 13px) */
@@ -38,9 +52,18 @@ ul > li[data-bullet="->"], ul > li[data-bullet="=>"] { margin-left: 8px; }
 
 ul > li[data-bullet]:before { content: attr(data-bullet) " "; position: absolute; right: 100%; white-space: pre; }
 
+/* Vertical element spacing */
+p, blockquote, table, pre { margin-top: 1em; margin-bottom: 0em; }
+
+ul, ol, dl { margin-top: 0; margin-bottom: 0em; }
+
+/* - descendants */
 ul ul, ul ol, ol ol, ol ul { margin-top: 0; margin-bottom: 0; }
 
+/* - siblings */
 li + li { margin-top: 0em; }
+
+/* - childen */
 li > p { margin-top: 1em; }
 
 /* Code */
@@ -62,7 +85,7 @@ img { max-width: 100%; }
 /* For horizontal rule, in Markdown: --- */
 hr { height: 0; margin: 1.5em 0; padding: 0; background: transparent; border: 0; border-bottom: 1px solid #dbdbdb; }
 
-/* Single line block quotes */
+/* Multiline Block quotes */
 blockquote { margin-left: 0; padding: 0 1em; color: #595959; border-left: 0.25em solid #dbdbdb; }
 blockquote > :first-child { margin-top: 0; }
 blockquote > :last-child { margin-bottom: 0; }

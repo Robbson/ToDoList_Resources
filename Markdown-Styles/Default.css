@@ -1,6 +1,11 @@
 html, body { margin: 0; padding: 0; background: #ffffff; color: #1f2328; }
 body { padding: 10px 12px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; line-height: 20px; word-wrap: break-word; }
-body > *:first-child { margin-top: 0 !important; }
+/* First-line spacing: keep the first block off the top edge and avoid
+   double spacing when a loose list wraps its first item in a paragraph.
+   Headings start without extra top spacing. */
+body > p:first-child, body > ul:first-child, body > ol:first-child, body > dl:first-child, body > blockquote:first-child, body > table:first-child, body > pre:first-child { margin-top: 1em; }
+body > h1:first-child, body > h2:first-child, body > h3:first-child, body > h4:first-child, body > h5:first-child, body > h6:first-child { margin-top: 0; }
+body > *:first-child > *:first-child, body > *:first-child > *:first-child > *:first-child, body > *:first-child > *:first-child > *:first-child > *:first-child { margin-top: 0; }
 body > *:last-child { margin-bottom: 0 !important; }
 h1, h2, h3, h4, h5, h6 { margin: 1.2em 0 0.6em; font-weight: 600; line-height: 1.25; }
 h1 { font-size: 2em; }
