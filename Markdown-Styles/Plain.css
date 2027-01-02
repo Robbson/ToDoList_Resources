@@ -37,12 +37,32 @@ body > *:first-child > *:first-child, body > *:first-child > *:first-child > *:f
 body > *:last-child { margin-bottom: 0 !important; }
 
 /* Headline formatting */
-h1, h2, h3, h4, h5, h6 { margin: 1.2em 0 0.6em; font-weight: 600; line-height: 1.25; font-family: Arial }
-h1 { font-size: 2em; padding-bottom: 0.3em; }
+h1, h2, h3, h4, h5, h6 { 
+	font-family: Arial;
+	font-weight: 600;
+	margin: 1.2em 0 0.6em;
+	line-height: 1.25;
+	
+	/* A not too dark blue color for headlines but different than links */
+	color: #4545ab;
+}
+
+/* First level headlines have a near black color */
+h1 { font-size: 2em; padding-bottom: 0.3em; color: #303030; }
+
 h2 { font-size: 1.5em; padding-bottom: 0.3em; }
+
 h3 { font-size: 1.25em; }
 h4 { font-size: 1em; }
 h5, h6 { font-size: 0.875em; color: #595959; }
+
+h1 + h2 {
+	margin-top: -0.5em;
+}
+
+h2 + h3 {
+	margin-top: -0.2em;
+}
 
 /* Indentation for bullet-items: match the editor's text indentation
    ("- " = 2 chars, "-> " / "=> " = 3 chars; 1 char = 8px in Lucida Console 13px) */
@@ -87,10 +107,14 @@ img { max-width: 100%; }
 /* For horizontal rule, in Markdown: --- */
 hr { height: 0; margin: 1.5em 0; padding: 0; background: transparent; border: 0; border-bottom: 1px solid #dbdbdb; }
 
-/* Multiline Block quotes */
-blockquote { margin-left: 0; padding: 0 1em; color: #595959; border-left: 0.25em solid #dbdbdb; }
-blockquote > :first-child { margin-top: 0; }
-blockquote > :last-child { margin-bottom: 0; }
+/* Block quotes */
+blockquote { 
+	margin-left: 0;
+	margin-bottom: 1.5em;
+	padding: 0 1em;
+	color: #595959;
+	border-left: 0.25em solid #ababab;
+}
 
 /* Keyboard Shortcuts: No Markdown Support, has to be HTML directly */
 kbd { display: inline-block; padding: 3px 5px; font: 11px Consolas, 'Courier New', monospace; line-height: 10px; border: 1px solid #dbdbdb; border-radius: 3px; }
